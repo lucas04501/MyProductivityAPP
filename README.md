@@ -1,4 +1,4 @@
-# LENS - Neural Neon Noir Productivity System
+# LENS Productivity
 
 A dopamine-fueled productivity system for Software Engineers, built with Next.js 15, Framer Motion, and premium glassmorphism design.
 
